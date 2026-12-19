@@ -1,5 +1,5 @@
 (() => {
-  const monthlyPrice = 79;
+  const monthlyPrice = 24.90;
   const networkRate = 0.05;
   const format = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
   const fields = [['level-one', 'level-one-total'], ['level-two', 'level-two-total'], ['level-three', 'level-three-total']];

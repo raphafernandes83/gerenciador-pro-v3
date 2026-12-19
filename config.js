@@ -14,7 +14,7 @@ window.GP_FORM_CONFIG={endpoint:"https://script.google.com/macros/s/AKfycbyiGH-5
   const formatBRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
 
   function initPartnerSimulation() {
-    const price = 79;
+    const price = 24.90;
     const networkRate = 0.05;
     const directRate = 0.30;
     const rows = [
@@ -117,37 +117,37 @@ window.GP_FORM_CONFIG={endpoint:"https://script.google.com/macros/s/AKfycbyiGH-5
             </div>
             <div>
               <span>EXEMPLO POR ASSINATURA</span>
-              <strong id="partner-direct-value">R$ 23,70</strong>
-              <small>30% de R$ 79,00</small>
+              <strong id="partner-direct-value">R$ 7,47</strong>
+              <small>30% de R$ 24,90</small>
             </div>
           </div>
 
           <div class="partner-sim-intro">
             <strong>Cenário de rede em três níveis</strong>
-            <p>A simulação abaixo usa a assinatura mensal de R$ 79,00 apenas como referência de cálculo e aplica 5% em cada nível da rede.</p>
+            <p>A simulação abaixo usa a assinatura mensal de R$ 24,90 apenas como referência de cálculo e aplica 5% em cada nível da rede.</p>
           </div>
 
           <div class="partner-sim-grid" aria-live="polite">
             <label>
               <span><b>1º nível</b><small>100 pessoas</small></span>
               <input id="partner-level-1" type="number" min="0" inputmode="numeric" value="100" aria-label="Pessoas no primeiro nível">
-              <strong id="partner-level-1-total">R$ 395,00</strong>
+              <strong id="partner-level-1-total">R$ 124,50</strong>
             </label>
             <label>
               <span><b>2º nível</b><small>1.000 pessoas</small></span>
               <input id="partner-level-2" type="number" min="0" inputmode="numeric" value="1000" aria-label="Pessoas no segundo nível">
-              <strong id="partner-level-2-total">R$ 3.950,00</strong>
+              <strong id="partner-level-2-total">R$ 1.245,00</strong>
             </label>
             <label>
               <span><b>3º nível</b><small>10.000 pessoas</small></span>
               <input id="partner-level-3" type="number" min="0" inputmode="numeric" value="10000" aria-label="Pessoas no terceiro nível">
-              <strong id="partner-level-3-total">R$ 39.500,00</strong>
+              <strong id="partner-level-3-total">R$ 12.450,00</strong>
             </label>
           </div>
 
           <div class="partner-total-card">
             <span>COMISSÃO DE REDE ILUSTRATIVA / MÊS</span>
-            <strong id="partner-network-total">R$ 43.845,00</strong>
+            <strong id="partner-network-total">R$ 13.819,50</strong>
             <small>Soma dos três níveis da simulação. A venda direta de 30% é apresentada separadamente.</small>
           </div>
 
