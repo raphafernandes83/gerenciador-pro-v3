@@ -1,6 +1,11 @@
 window.GP_FORM_CONFIG={endpoint:"https://script.google.com/macros/s/AKfycbyiGH-5FRXZteXMgog2bhaSEA1_UMOe78irya7DinWGfkmqDft6ELDJrcj12eHjMU2ZFQ/exec",requestTimeoutMs:15000};
 
+// Keep the partner offer paused until the commercial integration is ready.
+window.GP_PARTNER_PROGRAM_ENABLED = false;
+
 (() => {
+  if (window.GP_PARTNER_PROGRAM_ENABLED !== true) return;
+
   const styleLink = document.createElement('link');
   styleLink.rel = 'stylesheet';
   styleLink.href = 'partner-v3.css?v=20260902-3';
@@ -165,7 +170,13 @@ window.GP_FORM_CONFIG={endpoint:"https://script.google.com/macros/s/AKfycbyiGH-5
     prehide.remove();
   }
 
-  window.addEventListener('load', replaceRegistrationBlock, { once: true });
+  window.addEventListener('load', () => {
+    replaceRegistrationBlock();
+    document.querySelectorAll('[data-partner-paused]').forEach(element => {
+      element.hidden = false;
+      element.removeAttribute('inert');
+    });
+  }, { once: true });
   window.setTimeout(() => {
     const hidden = document.getElementById('partner-prehide');
     if (hidden && document.readyState === 'complete') hidden.remove();

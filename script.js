@@ -470,6 +470,7 @@
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
+    if (window.GP_PARTNER_PROGRAM_ENABLED !== true) return;
 
     // Implicit submit (Enter) before the final step must behave like
     // the current step's "Continuar" button, not jump directly to consent.

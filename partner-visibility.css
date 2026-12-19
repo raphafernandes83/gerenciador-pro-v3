@@ -1,0 +1,4 @@
+/* Keep partner-only content inaccessible before JavaScript or while paused. */
+[data-partner-paused][hidden] {
+  display: none !important;
+}
