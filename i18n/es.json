@@ -501,5 +501,8 @@
   "simulacao.69": "Se simularon 200.000 sesiones para cada sistema, manteniendo la misma tasa de acierto, el mismo payout, la misma banca inicial, la misma meta y el mismo límite de pérdida.",
   "simulacao.70": "El ejemplo anterior con aportes de $9 sirve solamente para demostrar, de forma simple, la diferencia entre el valor perdido en un Loss y la ganancia recibida en un Win con payout del 87%. No representa el valor del aporte utilizado en la simulación de $10.000.",
   "simulacao.71": "Como los cálculos son proporcionales, la lógica permanece igual independientemente del tamaño de la banca o del valor nominal del aporte.",
-  "simulacao.72": "Las simulaciones demuestran el comportamiento matemático de una configuración. No prevén operaciones futuras ni garantizan resultados financieros."
+  "simulacao.72": "Las simulaciones demuestran el comportamiento matemático de una configuración. No prevén operaciones futuras ni garantizan resultados financieros.",
+  "sales.subscribe": "Suscribirme ahora",
+  "sales.plans": "Ver planes",
+  "sales.account": "Acceder a mi cuenta"
 }

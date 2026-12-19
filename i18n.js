@@ -113,6 +113,11 @@
     garantirFonte(info);   // aqui e nao no clique: cobre tambem o idioma ja salvo
     document.documentElement.lang = codigo;
     document.documentElement.dir = info.dir;
+    // The translated pricing pages use a fixed language directory.
+    // Portuguese is the canonical root pricing page.
+    document.querySelectorAll("[data-pricing-link]").forEach(link => {
+      link.setAttribute("href", codigo === "pt" ? "precos.html" : `${codigo}/precos.html`);
+    });
 
     document.querySelectorAll("[data-idioma]").forEach(botao => {
       const ativo = botao.dataset.idioma === codigo;

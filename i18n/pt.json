@@ -501,5 +501,8 @@
   "simulacao.69": "Foram simuladas 200.000 sessões para cada sistema, mantendo a mesma taxa de acerto, o mesmo payout, a mesma banca inicial, a mesma meta e o mesmo limite de perda.",
   "simulacao.70": "O exemplo anterior com entradas de $9 serve apenas para demonstrar, de forma simples, a diferença entre o valor perdido em um Loss e o lucro recebido em um Win com payout de 87%. Ele não representa o valor da entrada utilizado na simulação de $10.000.",
   "simulacao.71": "Como os cálculos são proporcionais, a lógica permanece a mesma independentemente do tamanho da banca ou do valor nominal da entrada.",
-  "simulacao.72": "Simulações demonstram o comportamento matemático de uma configuração. Elas não preveem operações futuras nem garantem resultados financeiros."
+  "simulacao.72": "Simulações demonstram o comportamento matemático de uma configuração. Elas não preveem operações futuras nem garantem resultados financeiros.",
+  "sales.subscribe": "Assinar agora",
+  "sales.plans": "Conhecer os planos",
+  "sales.account": "Acessar minha conta"
 }

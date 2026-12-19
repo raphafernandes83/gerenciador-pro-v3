@@ -501,5 +501,8 @@
   "simulacao.69": "Für jedes System wurden 200.000 Sitzungen simuliert, mit derselben Trefferquote, demselben Payout, demselben Startkapital, demselben Ziel und demselben Verlustlimit.",
   "simulacao.70": "Das vorherige Beispiel mit Einsätzen von 9 $ dient nur dazu, einfach den Unterschied zwischen dem bei einem Loss verlorenen Betrag und dem bei einem Win erhaltenen Gewinn bei 87 % Payout zu zeigen. Es steht nicht für den Einsatz der Simulation mit 10.000 $.",
   "simulacao.71": "Da die Berechnungen proportional sind, bleibt die Logik unabhängig von Kapitalgröße oder nominalem Einsatzwert dieselbe.",
-  "simulacao.72": "Simulationen zeigen das mathematische Verhalten einer Konfiguration. Sie sagen keine künftigen Operationen voraus und garantieren keine finanziellen Ergebnisse."
+  "simulacao.72": "Simulationen zeigen das mathematische Verhalten einer Konfiguration. Sie sagen keine künftigen Operationen voraus und garantieren keine finanziellen Ergebnisse.",
+  "sales.subscribe": "Jetzt abonnieren",
+  "sales.plans": "Tarife ansehen",
+  "sales.account": "Auf mein Konto zugreifen"
 }

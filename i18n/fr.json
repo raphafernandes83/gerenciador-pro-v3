@@ -501,5 +501,8 @@
   "simulacao.69": "200 000 sessions ont été simulées pour chaque système, en gardant le même taux de réussite, le même payout, le même capital de départ, le même objectif et la même limite de perte.",
   "simulacao.70": "L’exemple précédent avec des mises de 9 $ sert uniquement à montrer simplement l’écart entre le montant perdu sur un Loss et le gain reçu sur un Win avec un payout de 87 %. Il ne représente pas la mise utilisée dans la simulation à 10 000 $.",
   "simulacao.71": "Les calculs étant proportionnels, la logique reste la même quels que soient la taille du capital ou le montant nominal de la mise.",
-  "simulacao.72": "Les simulations montrent le comportement mathématique d’une configuration. Elles ne prédisent pas les opérations futures et ne garantissent aucun résultat financier."
+  "simulacao.72": "Les simulations montrent le comportement mathématique d’une configuration. Elles ne prédisent pas les opérations futures et ne garantissent aucun résultat financier.",
+  "sales.subscribe": "S’abonner maintenant",
+  "sales.plans": "Voir les offres",
+  "sales.account": "Accéder à mon compte"
 }
